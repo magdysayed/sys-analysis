@@ -1,0 +1,1645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartFit | System Analysis & Design Project</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+<base target="_blank">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <div class="logo-icon">SF</div>
+                <span>SmartFit</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#phase1">Initiation</a></li>
+                <li><a href="#phase2">Planning</a></li>
+                <li><a href="#phase3">Analysis</a></li>
+                <li><a href="#phase4">Design</a></li>
+                <li><a href="#phase5">Testing</a></li>
+                <li><a href="#phase6">Monitoring</a></li>
+            </ul>
+            <button class="nav-toggle" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-bg">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge">SDLC Methodology</div>
+            <h1 class="hero-title">SmartFit</h1>
+            <p class="hero-subtitle">AI-Powered Fashion E-Commerce Platform</p>
+            <p class="hero-desc">System Analysis & Design Comprehensive Project Report</p>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-num">$450K</span>
+                    <span class="stat-label">Budget</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-num">2.5</span>
+                    <span class="stat-label">Months</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-num">5</span>
+                    <span class="stat-label">Members</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-num">59</span>
+                    <span class="stat-label">Responses</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <span>Scroll to explore</span>
+        </div>
+    </header>
+
+    <main class="main-content">
+
+        <!-- Phase 1: Project Initiation -->
+        <section id="phase1" class="phase-section">
+            <div class="section-header">
+                <span class="phase-number">01</span>
+                <div class="phase-title-group">
+                    <h2>Project Initiation</h2>
+                    <p>Defining the foundation of our AI-powered fashion platform</p>
+                </div>
+            </div>
+
+            <div class="grid-2">
+                <div class="glass-card">
+                    <h3 class="card-title">Project Information</h3>
+                    <div class="info-list">
+                        <div class="info-row">
+                            <span class="info-label">Project Name</span>
+                            <span class="info-value highlight">SmartFit</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Project Leader</span>
+                            <span class="info-value">Hamza</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Team Members</span>
+                            <span class="info-value">Seif, Hamza K., Hamza D., Mohammed, Ahmed</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Duration</span>
+                            <span class="info-value">May 5 - June 18, 2025</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Initial Budget</span>
+                            <span class="info-value success">$450,000</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="info-label">Final Budget</span>
+                            <span class="info-value danger">$500,000</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card">
+                    <h3 class="card-title">Project Scope</h3>
+                    <ul class="feature-list">
+                        <li><span class="check-icon">✓</span> AI-powered style recommendations</li>
+                        <li><span class="check-icon">✓</span> Virtual try-on with computer vision</li>
+                        <li><span class="check-icon">✓</span> Image-based product search</li>
+                        <li><span class="check-icon">✓</span> Multi-brand partnerships</li>
+                        <li><span class="check-icon">✓</span> Secure payment processing</li>
+                        <li><span class="check-icon">✓</span> GDPR-compliant data handling</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="glass-card full-width">
+                <h3 class="card-title">Problem Definition</h3>
+                <p class="card-desc">Online clothes shopping suffers from critical gaps that prevent customers from making confident purchases.</p>
+                <div class="problem-grid">
+                    <div class="problem-card">
+                        <div class="problem-icon">📏</div>
+                        <h4>Inconsistent Sizes</h4>
+                        <p>"L" size varies dramatically between brands, causing 55.9% of returns</p>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-icon">📸</div>
+                        <h4>Unclear Photos</h4>
+                        <p>Filters and poor lighting misrepresent colors and quality</p>
+                    </div>
+                    <div class="problem-card">
+                        <div class="problem-icon">🎯</div>
+                        <h4>No Style Guidance</h4>
+                        <p>Customers can't visualize outfit combinations before buying</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card full-width">
+                <h3 class="card-title">Project Objectives</h3>
+                <div class="objectives-grid">
+                    <div class="objective-item">
+                        <div class="obj-number">01</div>
+                        <div class="obj-content">
+                            <h4>AI Style Matching</h4>
+                            <p>Generate personalized recommendations from natural language prompts</p>
+                        </div>
+                    </div>
+                    <div class="objective-item">
+                        <div class="obj-number">02</div>
+                        <div class="obj-content">
+                            <h4>Virtual Try-On</h4>
+                            <p>Computer vision technology for realistic fit visualization</p>
+                        </div>
+                    </div>
+                    <div class="objective-item">
+                        <div class="obj-number">03</div>
+                        <div class="obj-content">
+                            <h4>Visual Search</h4>
+                            <p>Find similar items by uploading photos or using camera</p>
+                        </div>
+                    </div>
+                    <div class="objective-item">
+                        <div class="obj-number">04</div>
+                        <div class="obj-content">
+                            <h4>Smart Inventory</h4>
+                            <p>ML-powered demand forecasting and stock optimization</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card full-width">
+                <h3 class="card-title">SWOT Analysis</h3>
+                <div class="swot-grid">
+                    <div class="swot-card strengths">
+                        <div class="swot-header">
+                            <span class="swot-icon">💪</span>
+                            <h4>Strengths</h4>
+                        </div>
+                        <ul>
+                            <li>AI personalization engine</li>
+                            <li>Virtual try-on technology</li>
+                            <li>24/7 availability</li>
+                            <li>Multi-brand aggregation</li>
+                        </ul>
+                    </div>
+                    <div class="swot-card weaknesses">
+                        <div class="swot-header">
+                            <span class="swot-icon">⚠️</span>
+                            <h4>Weaknesses</h4>
+                        </div>
+                        <ul>
+                            <li>High development costs</li>
+                            <li>Data privacy concerns</li>
+                            <li>AI training requirements</li>
+                            <li>Technology dependency</li>
+                        </ul>
+                    </div>
+                    <div class="swot-card opportunities">
+                        <div class="swot-header">
+                            <span class="swot-icon">🚀</span>
+                            <h4>Opportunities</h4>
+                        </div>
+                        <ul>
+                            <li>$9.23B market by 2030</li>
+                            <li>Post-pandemic digital shift</li>
+                            <li>Gen-Z tech adoption</li>
+                            <li>B2B SaaS potential</li>
+                        </ul>
+                    </div>
+                    <div class="swot-card threats">
+                        <div class="swot-header">
+                            <span class="swot-icon">🛡️</span>
+                            <h4>Threats</h4>
+                        </div>
+                        <ul>
+                            <li>Big tech competition</li>
+                            <li>AI regulation changes</li>
+                            <li>Economic downturns</li>
+                            <li>Cybersecurity risks</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Phase 2: Project Planning -->
+        <section id="phase2" class="phase-section">
+            <div class="section-header">
+                <span class="phase-number">02</span>
+                <div class="phase-title-group">
+                    <h2>Project Planning</h2>
+                    <p>Strategic roadmap for successful implementation</p>
+                </div>
+            </div>
+
+            <div class="grid-3">
+                <div class="feasibility-card">
+                    <div class="feas-icon">⚙️</div>
+                    <h4>Operational</h4>
+                    <p>Evaluated e-commerce fashion market opportunities and customer pain points to ensure product-market fit</p>
+                </div>
+                <div class="feasibility-card">
+                    <div class="feas-icon">💻</div>
+                    <h4>Technical</h4>
+                    <p>Cloud infrastructure with auto-scaling, CDN, and microservices architecture for AI workloads</p>
+                </div>
+                <div class="feasibility-card">
+                    <div class="feas-icon">💰</div>
+                    <h4>Economic</h4>
+                    <p>Break-even analysis shows profitability at 15,000 monthly active users within 18 months</p>
+                </div>
+            </div>
+
+            <div class="glass-card full-width">
+                <h3 class="card-title">Cost Breakdown</h3>
+                <div class="cost-grid">
+                    <div class="cost-item">
+                        <div class="cost-bar" style="--percent: 34%"></div>
+                        <div class="cost-info">
+                            <span class="cost-name">AI & Computer Vision</span>
+                            <span class="cost-amount">$170,000</span>
+                        </div>
+                    </div>
+                    <div class="cost-item">
+                        <div class="cost-bar" style="--percent: 19%"></div>
+                        <div class="cost-info">
+                            <span class="cost-name">Human Resources</span>
+                            <span class="cost-amount">$95,000</span>
+                        </div>
+                    </div>
+                    <div class="cost-item">
+                        <div class="cost-bar" style="--percent: 16%"></div>
+                        <div class="cost-info">
+                            <span class="cost-name">Website & ERP</span>
+                            <span class="cost-amount">$80,000</span>
+                        </div>
+                    </div>
+                    <div class="cost-item">
+                        <div class="cost-bar" style="--percent: 12%"></div>
+                        <div class="cost-info">
+                            <span class="cost-name">Marketing</span>
+                            <span class="cost-amount">$60,000</span>
+                        </div>
+                    </div>
+                    <div class="cost-item">
+                        <div class="cost-bar" style="--percent: 10%"></div>
+                        <div class="cost-info">
+                            <span class="cost-name">Infrastructure</span>
+                            <span class="cost-amount">$45,000</span>
+                        </div>
+                    </div>
+                    <div class="cost-item">
+                        <div class="cost-bar" style="--percent: 9%"></div>
+                        <div class="cost-info">
+                            <span class="cost-name">Contingency</span>
+                            <span class="cost-amount">$50,000</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="cost-total">
+                    <span>Total Investment</span>
+                    <span class="total-amount">$500,000</span>
+                </div>
+            </div>
+
+            <!-- NEW: Work Breakdown Structure (WBS) -->
+            <div class="glass-card full-width">
+                <h3 class="card-title">Work Breakdown Structure (WBS)</h3>
+                <div class="wbs-container">
+                    <div class="wbs-level-1">
+                        <div class="wbs-node root">
+                            <span class="wbs-icon">📦</span>
+                            <span>SmartFit Project</span>
+                        </div>
+                        <div class="wbs-children">
+                            <div class="wbs-level-2">
+                                <div class="wbs-node">
+                                    <span class="wbs-icon">🔍</span>
+                                    <span>1. Analysis</span>
+                                </div>
+                                <div class="wbs-children">
+                                    <div class="wbs-level-3">
+                                        <div class="wbs-node"><span>1.1</span> Feasibility Study</div>
+                                        <div class="wbs-node"><span>1.2</span> User Research</div>
+                                        <div class="wbs-node"><span>1.3</span> Requirements</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="wbs-level-2">
+                                <div class="wbs-node">
+                                    <span class="wbs-icon">🎨</span>
+                                    <span>2. Design</span>
+                                </div>
+                                <div class="wbs-children">
+                                    <div class="wbs-level-3">
+                                        <div class="wbs-node"><span>2.1</span> UI/UX Design</div>
+                                        <div class="wbs-node"><span>2.2</span> Database Design</div>
+                                        <div class="wbs-node"><span>2.3</span> System Architecture</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="wbs-level-2">
+                                <div class="wbs-node">
+                                    <span class="wbs-icon">💻</span>
+                                    <span>3. Development</span>
+                                </div>
+                                <div class="wbs-children">
+                                    <div class="wbs-level-3">
+                                        <div class="wbs-node"><span>3.1</span> Frontend</div>
+                                        <div class="wbs-node"><span>3.2</span> Backend API</div>
+                                        <div class="wbs-node"><span>3.3</span> AI Integration</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="wbs-level-2">
+                                <div class="wbs-node">
+                                    <span class="wbs-icon">🧪</span>
+                                    <span>4. Testing</span>
+                                </div>
+                                <div class="wbs-children">
+                                    <div class="wbs-level-3">
+                                        <div class="wbs-node"><span>4.1</span> Unit Testing</div>
+                                        <div class="wbs-node"><span>4.2</span> Integration</div>
+                                        <div class="wbs-node"><span>4.3</span> UAT</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="wbs-level-2">
+                                <div class="wbs-node">
+                                    <span class="wbs-icon">🚀</span>
+                                    <span>5. Deployment</span>
+                                </div>
+                                <div class="wbs-children">
+                                    <div class="wbs-level-3">
+                                        <div class="wbs-node"><span>5.1</span> CI/CD Setup</div>
+                                        <div class="wbs-node"><span>5.2</span> Production Deploy</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- NEW: Gantt Chart -->
+            <div class="glass-card full-width">
+                <h3 class="card-title">Gantt Chart - Project Schedule</h3>
+                <p class="card-desc">Detailed project scheduling from May 5 to June 18, 2025 (6 weeks)</p>
+                <div class="gantt-wrapper">
+                    <div class="gantt-chart">
+                        <div class="gantt-header">
+                            <div class="gantt-task-col">Task</div>
+                            <div class="gantt-timeline">
+                                <div class="gantt-week">Week 1<br>May 5-11</div>
+                                <div class="gantt-week">Week 2<br>May 12-18</div>
+                                <div class="gantt-week">Week 3<br>May 19-25</div>
+                                <div class="gantt-week">Week 4<br>May 26-Jun 1</div>
+                                <div class="gantt-week">Week 5<br>Jun 2-8</div>
+                                <div class="gantt-week">Week 6<br>Jun 9-18</div>
+                            </div>
+                        </div>
+                        <div class="gantt-body">
+                            <div class="gantt-row">
+                                <div class="gantt-task">Define Project Scope</div>
+                                <div class="gantt-bars">
+                                    <div class="gantt-bar" style="--start: 0; --width: 15; --color: #6366f1;"></div>
+                                </div>
+                            </div>
+                            <div class="gantt-row">
+                                <div class="gantt-task">Draft AI Scripts</div>
+                                <div class="gantt-bars">
+                                    <div class="gantt-bar" style="--start: 5; --width: 20; --color: #8b5cf6;"></div>
+                                </div>
+                            </div>
+                            <div class="gantt-row">
+                                <div class="gantt-task">Develop Product Catalog</div>
+                                <div class="gantt-bars">
+                                    <div class="gantt-bar" style="--start: 5; --width: 25; --color: #6366f1;"></div>
+                                </div>
+                            </div>
+                            <div class="gantt-row">
+                                <div class="gantt-task">Build UI Pages</div>
+                                <div class="gantt-bars">
+                                    <div class="gantt-bar" style="--start: 20; --width: 20; --color: #ec4899;"></div>
+                                </div>
+                            </div>
+                            <div class="gantt-row">
+                                <div class="gantt-task">Create Diagrams</div>
+                                <div class="gantt-bars">
+                                    <div class="gantt-bar" style="--start: 10; --width: 20; --color: #10b981;"></div>
+                                </div>
+                            </div>
+                            <div class="gantt-row">
+                                <div class="gantt-task">Integrate Computer Vision</div>
+                                <div class="gantt-bars">
+                                    <div class="gantt-bar" style="--start: 35; --width: 25; --color: #8b5cf6;"></div>
+                                </div>
+                            </div>
+                            <div class="gantt-row">
+                                <div class="gantt-task">Test Virtual Try-On</div>
+                                <div class="gantt-bars">
+                                    <div class="gantt-bar" style="--start: 50; --width: 25; --color: #f59e0b;"></div>
+                                </div>
+                            </div>
+                            <div class="gantt-row">
+                                <div class="gantt-task">Write Landing Page</div>
+                                <div class="gantt-bars">
+                                    <div class="gantt-bar" style="--start: 30; --width: 20; --color: #6366f1;"></div>
+                                </div>
+                            </div>
+                            <div class="gantt-row">
+                                <div class="gantt-task">Build Landing Page</div>
+                                <div class="gantt-bars">
+                                    <div class="gantt-bar" style="--start: 40; --width: 20; --color: #ec4899;"></div>
+                                </div>
+                            </div>
+                            <div class="gantt-row">
+                                <div class="gantt-task">Review Surveys</div>
+                                <div class="gantt-bars">
+                                    <div class="gantt-bar" style="--start: 55; --width: 10; --color: #10b981;"></div>
+                                </div>
+                            </div>
+                            <div class="gantt-row">
+                                <div class="gantt-task">Develop Recommendation Engine</div>
+                                <div class="gantt-bars">
+                                    <div class="gantt-bar" style="--start: 40; --width: 25; --color: #8b5cf6;"></div>
+                                </div>
+                            </div>
+                            <div class="gantt-row">
+                                <div class="gantt-task">Code Review</div>
+                                <div class="gantt-bars">
+                                    <div class="gantt-bar" style="--start: 60; --width: 15; --color: #f59e0b;"></div>
+                                </div>
+                            </div>
+                            <div class="gantt-row">
+                                <div class="gantt-task">Finalize Checkout</div>
+                                <div class="gantt-bars">
+                                    <div class="gantt-bar" style="--start: 50; --width: 20; --color: #6366f1;"></div>
+                                </div>
+                            </div>
+                            <div class="gantt-row">
+                                <div class="gantt-task">Integrate Payment System</div>
+                                <div class="gantt-bars">
+                                    <div class="gantt-bar" style="--start: 65; --width: 15; --color: #ec4899;"></div>
+                                </div>
+                            </div>
+                            <div class="gantt-row">
+                                <div class="gantt-task">Usability Testing</div>
+                                <div class="gantt-bars">
+                                    <div class="gantt-bar" style="--start: 75; --width: 15; --color: #10b981;"></div>
+                                </div>
+                            </div>
+                            <div class="gantt-row">
+                                <div class="gantt-task">Fix Bugs</div>
+                                <div class="gantt-bars">
+                                    <div class="gantt-bar" style="--start: 80; --width: 15; --color: #f59e0b;"></div>
+                                </div>
+                            </div>
+                            <div class="gantt-row">
+                                <div class="gantt-task">Polish Design</div>
+                                <div class="gantt-bars">
+                                    <div class="gantt-bar" style="--start: 75; --width: 10; --color: #6366f1;"></div>
+                                </div>
+                            </div>
+                            <div class="gantt-row">
+                                <div class="gantt-task">Launch</div>
+                                <div class="gantt-bars">
+                                    <div class="gantt-bar" style="--start: 95; --width: 5; --color: #10b981;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="gantt-legend">
+                    <div class="legend-item"><span class="legend-dot" style="background:#6366f1"></span> Planning</div>
+                    <div class="legend-item"><span class="legend-dot" style="background:#8b5cf6"></span> AI/ML</div>
+                    <div class="legend-item"><span class="legend-dot" style="background:#ec4899"></span> Development</div>
+                    <div class="legend-item"><span class="legend-dot" style="background:#10b981"></span> Testing</div>
+                    <div class="legend-item"><span class="legend-dot" style="background:#f59e0b"></span> Review</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Phase 3: Analysis -->
+        <section id="phase3" class="phase-section">
+            <div class="section-header">
+                <span class="phase-number">03</span>
+                <div class="phase-title-group">
+                    <h2>System Analysis</h2>
+                    <p>Data-driven insights from user research</p>
+                </div>
+            </div>
+
+            <!-- NEW: User Information Gathering (Interview/Questionnaire) -->
+            <div class="glass-card full-width">
+                <h3 class="card-title">User Information Gathering</h3>
+                <p class="card-desc">Conducted surveys and interviews with 59 respondents via Google Forms to understand customer needs and validate AI feature demand.</p>
+
+                <div class="survey-section">
+                    <h4 class="survey-title">📋 Google Form Survey Questions</h4>
+                    <div class="question-list">
+                        <div class="question-card">
+                            <div class="question-num">Q1</div>
+                            <div class="question-content">
+                                <p class="question-text">How often do you shop for clothes?</p>
+                                <div class="question-options">
+                                    <span class="opt">Weekly</span>
+                                    <span class="opt">Monthly</span>
+                                    <span class="opt">Quarterly</span>
+                                    <span class="opt">Rarely</span>
+                                </div>
+                                <p class="question-insight"><strong>Insight:</strong> 44.1% shop monthly, 37.3% quarterly — indicating periodic planned purchases</p>
+                            </div>
+                        </div>
+                        <div class="question-card">
+                            <div class="question-num">Q2</div>
+                            <div class="question-content">
+                                <p class="question-text">What problems do you face while shopping?</p>
+                                <div class="question-options">
+                                    <span class="opt">Inconsistent Sizes</span>
+                                    <span class="opt">Lack of Style Recommendations</span>
+                                    <span class="opt">Returning</span>
+                                    <span class="opt">Inability to try clothes before buying</span>
+                                    <span class="opt">Unclear photos or visuals</span>
+                                </div>
+                                <p class="question-insight"><strong>Insight:</strong> 55.9% struggle with inconsistent sizes, 54.2% lack style guidance</p>
+                            </div>
+                        </div>
+                        <div class="question-card">
+                            <div class="question-num">Q3</div>
+                            <div class="question-content">
+                                <p class="question-text">What features do you want to see in the clothing AI assistant?</p>
+                                <div class="question-options">
+                                    <span class="opt">Style Recommendation based on prompt</span>
+                                    <span class="opt">Virtual Try On</span>
+                                    <span class="opt">Search for clothes by uploading photos</span>
+                                    <span class="opt">AI suggestions based on past purchases</span>
+                                </div>
+                                <p class="question-insight"><strong>Insight:</strong> 69.5% want style recommendations, 67.8% want virtual try-on</p>
+                            </div>
+                        </div>
+                        <div class="question-card">
+                            <div class="question-num">Q4</div>
+                            <div class="question-content">
+                                <p class="question-text">Where do you usually shop for clothes?</p>
+                                <div class="question-options">
+                                    <span class="opt">Physical Stores</span>
+                                    <span class="opt">Online Stores</span>
+                                    <span class="opt">Social Media Shops</span>
+                                    <span class="opt">Brand Apps</span>
+                                </div>
+                                <p class="question-insight"><strong>Insight:</strong> 89.8% still visit physical stores — opportunity for virtual experience</p>
+                            </div>
+                        </div>
+                        <div class="question-card">
+                            <div class="question-num">Q5</div>
+                            <div class="question-content">
+                                <p class="question-text">How would you describe your willingness to use AI while shopping for clothes?</p>
+                                <div class="question-options">
+                                    <span class="opt">Willing</span>
+                                    <span class="opt">Neutral</span>
+                                    <span class="opt">Unwilling</span>
+                                </div>
+                                <p class="question-insight"><strong>Insight:</strong> 45.8% willing, 50.8% neutral — large segment to convert with demos</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="interview-section">
+                    <h4 class="survey-title">🎤 Key Interview Findings</h4>
+                    <div class="interview-grid">
+                        <div class="interview-card">
+                            <div class="interview-avatar">👩</div>
+                            <div class="interview-content">
+                                <p class="interview-quote">"I waste hours trying to find matching outfits online. If AI could suggest complete looks, I would shop online way more."</p>
+                                <span class="interview-tag">Fashion Enthusiast, Age 24</span>
+                            </div>
+                        </div>
+                        <div class="interview-card">
+                            <div class="interview-avatar">👨</div>
+                            <div class="interview-content">
+                                <p class="interview-quote">"I never know if clothes will fit me. A virtual try-on would solve 90% of my hesitation about buying online."</p>
+                                <span class="interview-tag">Business Professional, Age 32</span>
+                            </div>
+                        </div>
+                        <div class="interview-card">
+                            <div class="interview-avatar">👩‍🦱</div>
+                            <div class="interview-content">
+                                <p class="interview-quote">"I see celebrities wearing great outfits but can never find similar items. Image search would be a game-changer."</p>
+                                <span class="interview-tag">Student, Age 21</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid-2">
+                <div class="glass-card">
+                    <h3 class="card-title">Survey Demographics</h3>
+                    <div class="chart-wrapper">
+                        <canvas id="freqChart"></canvas>
+                    </div>
+                </div>
+                <div class="glass-card">
+                    <h3 class="card-title">Desired AI Features</h3>
+                    <div class="chart-wrapper">
+                        <canvas id="featChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid-2">
+                <div class="glass-card">
+                    <h3 class="card-title">Shopping Pain Points</h3>
+                    <div class="chart-wrapper">
+                        <canvas id="painChart"></canvas>
+                    </div>
+                </div>
+                <div class="glass-card">
+                    <h3 class="card-title">AI Adoption Readiness</h3>
+                    <div class="chart-wrapper">
+                        <canvas id="readyChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card full-width">
+                <h3 class="card-title">System Comparison</h3>
+                <div class="comparison-table-wrapper">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Aspect</th>
+                                <th>Current System</th>
+                                <th>Proposed System</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Time to Purchase</strong></td>
+                                <td class="negative">2-3 hours in physical stores</td>
+                                <td class="positive">Under 10 minutes online</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Return Rate</strong></td>
+                                <td class="negative">30-40% due to fit issues</td>
+                                <td class="positive">Target: Under 10%</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Style Discovery</strong></td>
+                                <td class="negative">Manual browsing only</td>
+                                <td class="positive">AI-curated recommendations</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Availability</strong></td>
+                                <td class="negative">Store hours limited</td>
+                                <td class="positive">24/7 instant access</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Personalization</strong></td>
+                                <td class="negative">Generic experience</td>
+                                <td class="positive">ML-driven customization</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <!-- Phase 4: Design -->
+        <section id="phase4" class="phase-section">
+            <div class="section-header">
+                <span class="phase-number">04</span>
+                <div class="phase-title-group">
+                    <h2>System Design</h2>
+                    <p>Architecture, diagrams, and interface prototypes</p>
+                </div>
+            </div>
+
+            <!-- NEW: Use Case Scenario -->
+            <div class="glass-card full-width">
+                <h3 class="card-title">Use Case Scenario: AI Styling Assistant</h3>
+                <p class="card-desc">Detailed scenario for the "Generate AI Outfit Recommendation" use case based on user prompts.</p>
+
+                <div class="scenario-container">
+                    <div class="scenario-header">
+                        <div class="scenario-badge">UC-01</div>
+                        <h4>Generate AI Outfit Recommendation</h4>
+                    </div>
+
+                    <div class="scenario-grid">
+                        <div class="scenario-section">
+                            <h5>🎭 Actors</h5>
+                            <ul>
+                                <li><strong>Primary:</strong> Registered Customer</li>
+                                <li><strong>Secondary:</strong> AI Recommendation Engine, Product Database</li>
+                            </ul>
+                        </div>
+                        <div class="scenario-section">
+                            <h5>📋 Preconditions</h5>
+                            <ul>
+                                <li>User is logged into SmartFit account</li>
+                                <li>User has completed style preference profile</li>
+                                <li>AI model is trained and deployed</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="scenario-flow">
+                        <h5>🔄 Main Flow (Basic Scenario)</h5>
+                        <div class="flow-steps">
+                            <div class="flow-step">
+                                <div class="step-num">1</div>
+                                <div class="step-content">
+                                    <p class="step-action"><strong>Customer</strong> clicks "Try AI Styling" button on homepage</p>
+                                    <p class="step-system"><strong>System:</strong> Displays AI styling questionnaire modal</p>
+                                </div>
+                            </div>
+                            <div class="flow-step">
+                                <div class="step-num">2</div>
+                                <div class="step-content">
+                                    <p class="step-action"><strong>Customer</strong> selects occasion type: "Formal Business Meeting"</p>
+                                    <p class="step-system"><strong>System:</strong> Shows color preference options (Neutral, Bold, Pastel)</p>
+                                </div>
+                            </div>
+                            <div class="flow-step">
+                                <div class="step-num">3</div>
+                                <div class="step-content">
+                                    <p class="step-action"><strong>Customer</strong> chooses "Neutral", enters budget: "$150-$300"</p>
+                                    <p class="step-system"><strong>System:</strong> Validates budget range, shows style preference chips</p>
+                                </div>
+                            </div>
+                            <div class="flow-step">
+                                <div class="step-num">4</div>
+                                <div class="step-content">
+                                    <p class="step-action"><strong>Customer</strong> selects "Classic Professional" style</p>
+                                    <p class="step-system"><strong>System:</strong> Sends request to AI Engine with all parameters</p>
+                                </div>
+                            </div>
+                            <div class="flow-step">
+                                <div class="step-num">5</div>
+                                <div class="step-content">
+                                    <p class="step-action"><strong>AI Engine</strong> processes request using NLP and collaborative filtering</p>
+                                    <p class="step-system"><strong>System:</strong> Queries Product Database for matching items in stock</p>
+                                </div>
+                            </div>
+                            <div class="flow-step">
+                                <div class="step-num">6</div>
+                                <div class="step-content">
+                                    <p class="step-action"><strong>System</strong> generates 3 outfit combinations with confidence scores</p>
+                                    <p class="step-system"><strong>System:</strong> Displays results with product cards, prices, and "Try On" buttons</p>
+                                </div>
+                            </div>
+                            <div class="flow-step">
+                                <div class="step-num">7</div>
+                                <div class="step-content">
+                                    <p class="step-action"><strong>Customer</strong> clicks "Add to Cart" on preferred outfit</p>
+                                    <p class="step-system"><strong>System:</strong> Adds all items to cart, shows success notification</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="scenario-grid">
+                        <div class="scenario-section alt">
+                            <h5>⚠️ Alternative Flows</h5>
+                            <ul>
+                                <li><strong>AF1:</strong> If AI confidence &lt; 70%, system shows "Browse similar styles" option</li>
+                                <li><strong>AF2:</strong> If items out of stock, system suggests alternatives with similar attributes</li>
+                                <li><strong>AF3:</strong> If user not logged in, system prompts login before showing results</li>
+                            </ul>
+                        </div>
+                        <div class="scenario-section post">
+                            <h5>✅ Postconditions</h5>
+                            <ul>
+                                <li>Outfit recommendation saved to user history</li>
+                                <li>Cart updated with selected items</li>
+                                <li>ML model logs interaction for future training</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card full-width">
+                <h3 class="card-title">Use Case Diagram</h3>
+                <div class="diagram-container">
+                    <svg viewBox="0 0 900 550" class="diagram-svg">
+                        <!-- System Boundary -->
+                        <rect x="180" y="30" width="540" height="490" rx="12" fill="none" stroke="#e2e8f0" stroke-width="2" stroke-dasharray="8 4"/>
+                        <text x="450" y="55" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">SmartFit System</text>
+
+                        <!-- Actors -->
+                        <g transform="translate(60, 120)">
+                            <circle cx="0" cy="0" r="14" fill="none" stroke="#475569" stroke-width="2.5"/>
+                            <line x1="0" y1="14" x2="0" y2="45" stroke="#475569" stroke-width="2.5"/>
+                            <line x1="-20" y1="25" x2="20" y2="25" stroke="#475569" stroke-width="2.5"/>
+                            <line x1="-15" y1="65" x2="0" y2="45" stroke="#475569" stroke-width="2.5"/>
+                            <line x1="15" y1="65" x2="0" y2="45" stroke="#475569" stroke-width="2.5"/>
+                            <text x="0" y="85" text-anchor="middle" font-size="12" font-weight="600" fill="#475569">New Customer</text>
+                        </g>
+
+                        <g transform="translate(60, 380)">
+                            <circle cx="0" cy="0" r="14" fill="none" stroke="#475569" stroke-width="2.5"/>
+                            <line x1="0" y1="14" x2="0" y2="45" stroke="#475569" stroke-width="2.5"/>
+                            <line x1="-20" y1="25" x2="20" y2="25" stroke="#475569" stroke-width="2.5"/>
+                            <line x1="-15" y1="65" x2="0" y2="45" stroke="#475569" stroke-width="2.5"/>
+                            <line x1="15" y1="65" x2="0" y2="45" stroke="#475569" stroke-width="2.5"/>
+                            <text x="0" y="85" text-anchor="middle" font-size="12" font-weight="600" fill="#475569">Registered</text>
+                            <text x="0" y="100" text-anchor="middle" font-size="12" font-weight="600" fill="#475569">Customer</text>
+                        </g>
+
+                        <!-- Generalization lines -->
+                        <line x1="75" y1="205" x2="140" y2="270" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 2"/>
+                        <line x1="75" y1="380" x2="140" y2="315" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="4 2"/>
+                        <polygon points="140,270 135,280 145,280" fill="white" stroke="#94a3b8" stroke-width="1.5"/>
+                        <polygon points="140,315 135,305 145,305" fill="white" stroke="#94a3b8" stroke-width="1.5"/>
+
+                        <!-- Generalized Customer -->
+                        <g transform="translate(155, 290)">
+                            <circle cx="0" cy="0" r="14" fill="none" stroke="#6366f1" stroke-width="2.5"/>
+                            <line x1="0" y1="14" x2="0" y2="45" stroke="#6366f1" stroke-width="2.5"/>
+                            <line x1="-20" y1="25" x2="20" y2="25" stroke="#6366f1" stroke-width="2.5"/>
+                            <line x1="-15" y1="65" x2="0" y2="45" stroke="#6366f1" stroke-width="2.5"/>
+                            <line x1="15" y1="65" x2="0" y2="45" stroke="#6366f1" stroke-width="2.5"/>
+                            <text x="0" y="85" text-anchor="middle" font-size="12" font-weight="700" fill="#6366f1">Customer</text>
+                        </g>
+
+                        <!-- Use Cases -->
+                        <ellipse cx="380" cy="120" rx="70" ry="32" fill="#f8fafc" stroke="#6366f1" stroke-width="2"/>
+                        <text x="380" y="125" text-anchor="middle" font-size="13" font-weight="600" fill="#1e293b">Register Account</text>
+
+                        <ellipse cx="580" cy="200" rx="70" ry="32" fill="#f8fafc" stroke="#6366f1" stroke-width="2"/>
+                        <text x="580" y="205" text-anchor="middle" font-size="13" font-weight="600" fill="#1e293b">Login</text>
+
+                        <ellipse cx="380" cy="290" rx="80" ry="32" fill="#f8fafc" stroke="#8b5cf6" stroke-width="2"/>
+                        <text x="380" y="295" text-anchor="middle" font-size="13" font-weight="600" fill="#1e293b">Browse Products</text>
+
+                        <ellipse cx="380" cy="390" rx="70" ry="32" fill="#f8fafc" stroke="#8b5cf6" stroke-width="2"/>
+                        <text x="380" y="395" text-anchor="middle" font-size="13" font-weight="600" fill="#1e293b">Add to Cart</text>
+
+                        <ellipse cx="580" cy="390" rx="70" ry="32" fill="#f8fafc" stroke="#ec4899" stroke-width="2"/>
+                        <text x="580" y="395" text-anchor="middle" font-size="13" font-weight="600" fill="#1e293b">Checkout</text>
+
+                        <ellipse cx="580" cy="480" rx="70" ry="28" fill="#f8fafc" stroke="#10b981" stroke-width="2"/>
+                        <text x="580" y="485" text-anchor="middle" font-size="13" font-weight="600" fill="#1e293b">AI Styling</text>
+
+                        <ellipse cx="750" cy="120" rx="65" ry="28" fill="#fef2f2" stroke="#ef4444" stroke-width="2" stroke-dasharray="4 2"/>
+                        <text x="750" y="125" text-anchor="middle" font-size="12" font-weight="600" fill="#991b1b">Handle Error</text>
+
+                        <!-- Association lines -->
+                        <line x1="195" y1="290" x2="310" y2="120" stroke="#94a3b8" stroke-width="1.5"/>
+                        <line x1="195" y1="290" x2="510" y2="200" stroke="#94a3b8" stroke-width="1.5"/>
+                        <line x1="195" y1="290" x2="300" y2="290" stroke="#94a3b8" stroke-width="1.5"/>
+                        <line x1="195" y1="290" x2="310" y2="390" stroke="#94a3b8" stroke-width="1.5"/>
+                        <line x1="195" y1="330" x2="510" y2="390" stroke="#94a3b8" stroke-width="1.5"/>
+                        <line x1="195" y1="350" x2="510" y2="480" stroke="#94a3b8" stroke-width="1.5"/>
+
+                        <!-- Include relationships (dashed) -->
+                        <line x1="450" y1="200" x2="510" y2="200" stroke="#6366f1" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#arrowInc)"/>
+                        <text x="480" y="195" font-size="9" fill="#6366f1" font-weight="600">«include»</text>
+
+                        <line x1="450" y1="290" x2="510" y2="220" stroke="#8b5cf6" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#arrowInc)"/>
+
+                        <line x1="450" y1="390" x2="450" y2="322" stroke="#8b5cf6" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#arrowInc)"/>
+
+                        <line x1="510" y1="390" x2="450" y2="390" stroke="#ec4899" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#arrowInc)"/>
+
+                        <!-- Extend relationship -->
+                        <line x1="650" y1="200" x2="685" y2="148" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="5 3" marker-end="url(#arrowExt)"/>
+                        <text x="670" y="170" font-size="9" fill="#ef4444" font-weight="600">«extend»</text>
+
+                        <!-- Markers -->
+                        <defs>
+                            <marker id="arrowInc" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+                                <path d="M0,0 L0,10 L9,5 z" fill="#6366f1"/>
+                            </marker>
+                            <marker id="arrowExt" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+                                <path d="M0,0 L0,10 L9,5 z" fill="#ef4444"/>
+                            </marker>
+                        </defs>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="glass-card full-width">
+                <h3 class="card-title">Entity Relationship Diagram</h3>
+                <div class="diagram-container">
+                    <svg viewBox="0 0 900 500" class="diagram-svg">
+                        <!-- Customer Entity -->
+                        <g transform="translate(50, 50)">
+                            <rect x="0" y="0" width="180" height="200" rx="8" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+                            <rect x="0" y="0" width="180" height="36" rx="8" fill="#1e293b"/>
+                            <rect x="0" y="28" width="180" height="8" fill="#1e293b"/>
+                            <text x="90" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="white">CUSTOMER</text>
+
+                            <text x="10" y="55" font-size="12" font-weight="700" fill="#dc2626">PK</text>
+                            <text x="35" y="55" font-size="12" font-weight="600" fill="#1e293b">CustomerID</text>
+
+                            <text x="10" y="78" font-size="12" fill="#475569">FirstName</text>
+                            <text x="10" y="101" font-size="12" fill="#475569">LastName</text>
+                            <text x="10" y="124" font-size="12" fill="#475569">Email</text>
+                            <text x="10" y="147" font-size="12" fill="#475569">PasswordHash</text>
+                            <text x="10" y="170" font-size="12" fill="#475569">BodyProfile</text>
+                            <text x="10" y="193" font-size="12" fill="#475569">StylePrefs (JSON)</text>
+                        </g>
+
+                        <!-- Product Entity -->
+                        <g transform="translate(360, 50)">
+                            <rect x="0" y="0" width="180" height="200" rx="8" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+                            <rect x="0" y="0" width="180" height="36" rx="8" fill="#1e293b"/>
+                            <rect x="0" y="28" width="180" height="8" fill="#1e293b"/>
+                            <text x="90" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="white">PRODUCT</text>
+
+                            <text x="10" y="55" font-size="12" font-weight="700" fill="#dc2626">PK</text>
+                            <text x="35" y="55" font-size="12" font-weight="600" fill="#1e293b">ProductID</text>
+
+                            <text x="10" y="78" font-size="12" fill="#475569">Name</text>
+                            <text x="10" y="101" font-size="12" fill="#475569">Brand</text>
+                            <text x="10" y="124" font-size="12" fill="#475569">Price</text>
+                            <text x="10" y="147" font-size="12" fill="#475569">Category</text>
+                            <text x="10" y="170" font-size="12" fill="#475569">SizeChart (JSON)</text>
+                            <text x="10" y="193" font-size="12" fill="#475569">3DModelURL</text>
+                        </g>
+
+                        <!-- Order Entity -->
+                        <g transform="translate(670, 50)">
+                            <rect x="0" y="0" width="180" height="170" rx="8" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+                            <rect x="0" y="0" width="180" height="36" rx="8" fill="#1e293b"/>
+                            <rect x="0" y="28" width="180" height="8" fill="#1e293b"/>
+                            <text x="90" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="white">ORDER</text>
+
+                            <text x="10" y="55" font-size="12" font-weight="700" fill="#dc2626">PK</text>
+                            <text x="35" y="55" font-size="12" font-weight="600" fill="#1e293b">OrderID</text>
+
+                            <text x="10" y="78" font-size="12" fill="#2563eb" font-weight="600">FK CustomerID</text>
+                            <text x="10" y="101" font-size="12" fill="#475569">OrderDate</text>
+                            <text x="10" y="124" font-size="12" fill="#475569">TotalAmount</text>
+                            <text x="10" y="147" font-size="12" fill="#475569">Status</text>
+                        </g>
+
+                        <!-- Payment Entity -->
+                        <g transform="translate(50, 320)">
+                            <rect x="0" y="0" width="180" height="140" rx="8" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+                            <rect x="0" y="0" width="180" height="36" rx="8" fill="#1e293b"/>
+                            <rect x="0" y="28" width="180" height="8" fill="#1e293b"/>
+                            <text x="90" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="white">PAYMENT</text>
+
+                            <text x="10" y="55" font-size="12" font-weight="700" fill="#dc2626">PK</text>
+                            <text x="35" y="55" font-size="12" font-weight="600" fill="#1e293b">PaymentID</text>
+
+                            <text x="10" y="78" font-size="12" fill="#2563eb" font-weight="600">FK OrderID</text>
+                            <text x="10" y="101" font-size="12" fill="#475569">Method</text>
+                            <text x="10" y="124" font-size="12" fill="#475569">TransactionRef</text>
+                        </g>
+
+                        <!-- Inventory Entity -->
+                        <g transform="translate(360, 320)">
+                            <rect x="0" y="0" width="180" height="140" rx="8" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+                            <rect x="0" y="0" width="180" height="36" rx="8" fill="#1e293b"/>
+                            <rect x="0" y="28" width="180" height="8" fill="#1e293b"/>
+                            <text x="90" y="24" text-anchor="middle" font-size="14" font-weight="700" fill="white">INVENTORY</text>
+
+                            <text x="10" y="55" font-size="12" font-weight="700" fill="#dc2626">PK</text>
+                            <text x="35" y="55" font-size="12" font-weight="600" fill="#1e293b">InventoryID</text>
+
+                            <text x="10" y="78" font-size="12" fill="#2563eb" font-weight="600">FK ProductID</text>
+                            <text x="10" y="101" font-size="12" fill="#475569">Quantity</text>
+                            <text x="10" y="124" font-size="12" fill="#475569">WarehouseLoc</text>
+                        </g>
+
+                        <!-- Relationships -->
+                        <line x1="230" y1="150" x2="360" y2="150" stroke="#94a3b8" stroke-width="2"/>
+                        <text x="295" y="140" text-anchor="middle" font-size="11" font-weight="600" fill="#64748b">purchases (1:N)</text>
+                        <circle cx="230" cy="150" r="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+                        <line x1="356" y1="150" x2="350" y2="146" stroke="#94a3b8" stroke-width="2"/>
+                        <line x1="356" y1="150" x2="350" y2="154" stroke="#94a3b8" stroke-width="2"/>
+
+                        <line x1="540" y1="150" x2="670" y2="150" stroke="#94a3b8" stroke-width="2"/>
+                        <text x="605" y="140" text-anchor="middle" font-size="11" font-weight="600" fill="#64748b">contains (1:N)</text>
+                        <circle cx="540" cy="150" r="4" fill="#f8fafc" stroke="#94a3b8" stroke-width="2"/>
+                        <line x1="666" y1="150" x2="660" y2="146" stroke="#94a3b8" stroke-width="2"/>
+                        <line x1="666" y1="150" x2="660" y2="154" stroke="#94a3b8" stroke-width="2"/>
+
+                        <line x1="140" y1="250" x2="140" y2="320" stroke="#94a3b8" stroke-width="2"/>
+                        <text x="155" y="290" font-size="11" font-weight="600" fill="#64748b">makes (1:N)</text>
+
+                        <line x1="450" y1="250" x2="450" y2="320" stroke="#94a3b8" stroke-width="2"/>
+                        <text x="465" y="290" font-size="11" font-weight="600" fill="#64748b">tracks (1:1)</text>
+
+                        <line x1="760" y1="220" x2="760" y2="380" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5 3"/>
+                        <text x="775" y="305" font-size="11" font-weight="600" fill="#64748b">processes (1:1)</text>
+                    </svg>
+                </div>
+            </div>
+
+            <div class="glass-card full-width">
+                <h3 class="card-title">Data Flow Diagrams</h3>
+                <div class="dfd-tabs">
+                    <button class="dfd-tab active" onclick="switchDfd('context')">Context (Level 0)</button>
+                    <button class="dfd-tab" onclick="switchDfd('level0')">Level 0 DFD</button>
+                    <button class="dfd-tab" onclick="switchDfd('level1')">Level 1 DFD</button>
+                </div>
+
+                <div id="dfd-context" class="dfd-content active">
+                    <div class="diagram-container">
+                        <svg viewBox="0 0 800 450" class="diagram-svg">
+                            <!-- Central Process -->
+                            <rect x="280" y="160" width="240" height="120" rx="16" fill="#f8fafc" stroke="#6366f1" stroke-width="3"/>
+                            <text x="400" y="205" text-anchor="middle" font-size="18" font-weight="700" fill="#1e293b">SmartFit System</text>
+                            <text x="400" y="230" text-anchor="middle" font-size="14" fill="#6366f1" font-weight="600">Process 0</text>
+                            <circle cx="400" cy="250" r="12" fill="none" stroke="#6366f1" stroke-width="2"/>
+                            <text x="400" y="255" text-anchor="middle" font-size="12" font-weight="700" fill="#6366f1">0</text>
+
+                            <!-- Customer -->
+                            <rect x="40" y="60" width="120" height="70" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+                            <text x="100" y="85" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Customer</text>
+                            <text x="100" y="105" text-anchor="middle" font-size="11" fill="#64748b">External Entity</text>
+
+                            <!-- Inventory -->
+                            <rect x="40" y="320" width="120" height="70" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+                            <text x="100" y="345" text-anchor="middle" font-size="14" font-weight="700" fill="#1e293b">Inventory</text>
+                            <text x="100" y="365" text-anchor="middle" font-size="11" fill="#64748b">External Entity</text>
+
+                            <!-- Payment Gateway -->
+                            <rect x="640" y="60" width="120" height="70" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+                            <text x="700" y="85" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">Payment</text>
+                            <text x="700" y="105" text-anchor="middle" font-size="11" fill="#64748b">External Entity</text>
+
+                            <!-- Shipping -->
+                            <rect x="640" y="320" width="120" height="70" rx="8" fill="#f1f5f9" stroke="#475569" stroke-width="2"/>
+                            <text x="700" y="345" text-anchor="middle" font-size="13" font-weight="700" fill="#1e293b">Shipping</text>
+                            <text x="700" y="365" text-anchor="middle" font-size="11" fill="#64748b">External Entity</text>
+
+                            <!-- Data Flows - Customer -->
+                            <line x1="160" y1="95" x2="280" y2="190" stroke="#6366f1" stroke-width="2" marker-end="url(#arr)"/>
+                            <text x="200" y="135" font-size="10" fill="#475569" font-weight="600">Registration</text>
+
+                            <line x1="160" y1="120" x2="280" y2="210" stroke="#6366f1" stroke-width="2" marker-end="url(#arr)"/>
+                            <text x="195" y="160" font-size="10" fill="#475569" font-weight="600">Order Request</text>
+
+                            <line x1="280" y1="250" x2="160" y2="130" stroke="#10b981" stroke-width="2" marker-end="url(#arr2)"/>
+                            <text x="195" y="200" font-size="10" fill="#059669" font-weight="600">Confirmation</text>
+
+                            <!-- Data Flows - Inventory -->
+                            <line x1="280" y1="260" x2="160" y2="340" stroke="#6366f1" stroke-width="2" marker-end="url(#arr)"/>
+                            <text x="195" y="310" font-size="10" fill="#475569" font-weight="600">Stock Check</text>
+
+                            <line x1="160" y1="340" x2="280" y2="280" stroke="#10b981" stroke-width="2" marker-end="url(#arr2)"/>
+                            <text x="195" y="320" font-size="10" fill="#059669" font-weight="600">Availability</text>
+
+                            <!-- Data Flows - Payment -->
+                            <line x1="520" y1="190" x2="640" y2="95" stroke="#6366f1" stroke-width="2" marker-end="url(#arr)"/>
+                            <text x="590" y="135" font-size="10" fill="#475569" font-weight="600">Payment Data</text>
+
+                            <line x1="640" y1="120" x2="520" y2="210" stroke="#10b981" stroke-width="2" marker-end="url(#arr2)"/>
+                            <text x="590" y="160" font-size="10" fill="#059669" font-weight="600">Auth Result</text>
+
+                            <!-- Data Flows - Shipping -->
+                            <line x1="520" y1="250" x2="640" y2="340" stroke="#6366f1" stroke-width="2" marker-end="url(#arr)"/>
+                            <text x="590" y="305" font-size="10" fill="#475569" font-weight="600">Ship Request</text>
+
+                            <line x1="640" y1="340" x2="520" y2="270" stroke="#10b981" stroke-width="2" marker-end="url(#arr2)"/>
+                            <text x="590" y="320" font-size="10" fill="#059669" font-weight="600">Tracking Info</text>
+
+                            <defs>
+                                <marker id="arr" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+                                    <path d="M0,0 L0,10 L9,5 z" fill="#6366f1"/>
+                                </marker>
+                                <marker id="arr2" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto">
+                                    <path d="M0,0 L0,10 L9,5 z" fill="#10b981"/>
+                                </marker>
+                            </defs>
+                        </svg>
+                    </div>
+                </div>
+
+                <div id="dfd-level0" class="dfd-content">
+                    <div class="diagram-container">
+                        <svg viewBox="0 0 900 550" class="diagram-svg">
+                            <!-- Process 1 -->
+                            <rect x="50" y="40" width="160" height="70" rx="8" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+                            <text x="130" y="65" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b">1.0</text>
+                            <text x="130" y="85" text-anchor="middle" font-size="12" font-weight="600" fill="#4338ca">Validate User</text>
+                            <text x="130" y="100" text-anchor="middle" font-size="11" fill="#6366f1">Registration/Login</text>
+
+                            <!-- Process 2 -->
+                            <rect x="50" y="200" width="160" height="70" rx="8" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+                            <text x="130" y="225" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b">2.0</text>
+                            <text x="130" y="245" text-anchor="middle" font-size="12" font-weight="600" fill="#4338ca">Process Order</text>
+                            <text x="130" y="260" text-anchor="middle" font-size="11" fill="#6366f1">Cart & Checkout</text>
+
+                            <!-- Process 3 -->
+                            <rect x="370" y="120" width="160" height="70" rx="8" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="2"/>
+                            <text x="450" y="145" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b">3.0</text>
+                            <text x="450" y="165" text-anchor="middle" font-size="12" font-weight="600" fill="#6d28d9">AI Engine</text>
+                            <text x="450" y="180" text-anchor="middle" font-size="11" fill="#8b5cf6">Recommendations</text>
+
+                            <!-- Process 4 -->
+                            <rect x="370" y="280" width="160" height="70" rx="8" fill="#fdf2f8" stroke="#ec4899" stroke-width="2"/>
+                            <text x="450" y="305" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b">4.0</text>
+                            <text x="450" y="325" text-anchor="middle" font-size="12" font-weight="600" fill="#be185d">Visual Try-On</text>
+                            <text x="450" y="340" text-anchor="middle" font-size="11" fill="#ec4899">Computer Vision</text>
+
+                            <!-- Process 5 -->
+                            <rect x="690" y="200" width="160" height="70" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+                            <text x="770" y="225" text-anchor="middle" font-size="12" font-weight="700" fill="#1e293b">5.0</text>
+                            <text x="770" y="245" text-anchor="middle" font-size="12" font-weight="600" fill="#047857">Payment</text>
+                            <text x="770" y="260" text-anchor="middle" font-size="11" fill="#10b981">Processing</text>
+
+                            <!-- Data Stores -->
+                            <rect x="370" y="420" width="140" height="50" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+                            <text x="440" y="440" text-anchor="middle" font-size="11" font-weight="700" fill="#92400e">D1: Users</text>
+                            <text x="440" y="455" text-anchor="middle" font-size="10" fill="#b45309">Customer Database</text>
+
+                            <rect x="50" y="420" width="140" height="50" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+                            <text x="120" y="440" text-anchor="middle" font-size="11" font-weight="700" fill="#92400e">D2: Products</text>
+                            <text x="120" y="455" text-anchor="middle" font-size="10" fill="#b45309">Catalog & Inventory</text>
+
+                            <rect x="690" y="420" width="140" height="50" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+                            <text x="760" y="440" text-anchor="middle" font-size="11" font-weight="700" fill="#92400e">D3: Orders</text>
+                            <text x="760" y="455" text-anchor="middle" font-size="10" fill="#b45309">Transaction Log</text>
+
+                            <!-- Flows -->
+                            <line x1="210" y1="75" x2="370" y2="155" stroke="#6366f1" stroke-width="1.5" marker-end="url(#a1)"/>
+                            <text x="280" y="110" font-size="9" fill="#475569">User Data</text>
+
+                            <line x1="210" y1="235" x2="370" y2="155" stroke="#6366f1" stroke-width="1.5" marker-end="url(#a1)"/>
+                            <text x="280" y="200" font-size="9" fill="#475569">Cart Items</text>
+
+                            <line x1="530" y1="155" x2="690" y2="235" stroke="#8b5cf6" stroke-width="1.5" marker-end="url(#a2)"/>
+                            <text x="600" y="190" font-size="9" fill="#6d28d9">AI Results</text>
+
+                            <line x1="210" y1="270" x2="370" y2="315" stroke="#6366f1" stroke-width="1.5" marker-end="url(#a1)"/>
+                            <text x="280" y="300" font-size="9" fill="#475569">Image Upload</text>
+
+                            <line x1="530" y1="315" x2="690" y2="270" stroke="#ec4899" stroke-width="1.5" marker-end="url(#a3)"/>
+                            <text x="600" y="300" font-size="9" fill="#be185d">Try-On Result</text>
+
+                            <line x1="530" y1="235" x2="690" y2="235" stroke="#6366f1" stroke-width="1.5" marker-end="url(#a1)"/>
+                            <text x="610" y="225" font-size="9" fill="#475569">Payment Request</text>
+
+                            <line x1="130" y1="110" x2="130" y2="200" stroke="#6366f1" stroke-width="1.5" marker-end="url(#a1)"/>
+
+                            <line x1="130" y1="420" x2="130" y2="270" stroke="#d97706" stroke-width="1.5" marker-end="url(#a4)"/>
+                            <text x="145" y="350" font-size="9" fill="#92400e">Read/Write</text>
+
+                            <line x1="440" y1="420" x2="440" y2="190" stroke="#d97706" stroke-width="1.5" marker-end="url(#a4)"/>
+                            <text x="455" y="310" font-size="9" fill="#92400e">Read/Write</text>
+
+                            <line x1="760" y1="420" x2="760" y2="270" stroke="#d97706" stroke-width="1.5" marker-end="url(#a4)"/>
+                            <text x="775" y="350" font-size="9" fill="#92400e">Read/Write</text>
+
+                            <defs>
+                                <marker id="a1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+                                    <path d="M0,0 L0,8 L7,4 z" fill="#6366f1"/>
+                                </marker>
+                                <marker id="a2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+                                    <path d="M0,0 L0,8 L7,4 z" fill="#8b5cf6"/>
+                                </marker>
+                                <marker id="a3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+                                    <path d="M0,0 L0,8 L7,4 z" fill="#ec4899"/>
+                                </marker>
+                                <marker id="a4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+                                    <path d="M0,0 L0,8 L7,4 z" fill="#d97706"/>
+                                </marker>
+                            </defs>
+                        </svg>
+                    </div>
+                </div>
+
+                <!-- NEW: Level 1 DFD -->
+                <div id="dfd-level1" class="dfd-content">
+                    <div class="diagram-container">
+                        <svg viewBox="0 0 900 600" class="diagram-svg">
+                            <!-- Process 1.1 -->
+                            <rect x="50" y="30" width="140" height="60" rx="8" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+                            <text x="120" y="55" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">1.1</text>
+                            <text x="120" y="72" text-anchor="middle" font-size="11" font-weight="600" fill="#4338ca">Validate Input</text>
+
+                            <!-- Process 1.2 -->
+                            <rect x="50" y="130" width="140" height="60" rx="8" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+                            <text x="120" y="155" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">1.2</text>
+                            <text x="120" y="172" text-anchor="middle" font-size="11" font-weight="600" fill="#4338ca">Check Credentials</text>
+
+                            <!-- Process 2.1 -->
+                            <rect x="50" y="250" width="140" height="60" rx="8" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+                            <text x="120" y="275" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">2.1</text>
+                            <text x="120" y="292" text-anchor="middle" font-size="11" font-weight="600" fill="#4338ca">Process Cart</text>
+
+                            <!-- Process 2.2 -->
+                            <rect x="50" y="350" width="140" height="60" rx="8" fill="#eef2ff" stroke="#6366f1" stroke-width="2"/>
+                            <text x="120" y="375" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">2.2</text>
+                            <text x="120" y="392" text-anchor="middle" font-size="11" font-weight="600" fill="#4338ca">Validate Stock</text>
+
+                            <!-- Process 3.1 -->
+                            <rect x="350" y="80" width="140" height="60" rx="8" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="2"/>
+                            <text x="420" y="105" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">3.1</text>
+                            <text x="420" y="122" text-anchor="middle" font-size="11" font-weight="600" fill="#6d28d9">NLP Processing</text>
+
+                            <!-- Process 3.2 -->
+                            <rect x="350" y="180" width="140" height="60" rx="8" fill="#f5f3ff" stroke="#8b5cf6" stroke-width="2"/>
+                            <text x="420" y="205" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">3.2</text>
+                            <text x="420" y="222" text-anchor="middle" font-size="11" font-weight="600" fill="#6d28d9">Match Products</text>
+
+                            <!-- Process 4.1 -->
+                            <rect x="350" y="300" width="140" height="60" rx="8" fill="#fdf2f8" stroke="#ec4899" stroke-width="2"/>
+                            <text x="420" y="325" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">4.1</text>
+                            <text x="420" y="342" text-anchor="middle" font-size="11" font-weight="600" fill="#be185d">Process Image</text>
+
+                            <!-- Process 4.2 -->
+                            <rect x="350" y="400" width="140" height="60" rx="8" fill="#fdf2f8" stroke="#ec4899" stroke-width="2"/>
+                            <text x="420" y="425" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">4.2</text>
+                            <text x="420" y="442" text-anchor="middle" font-size="11" font-weight="600" fill="#be185d">Overlay Garment</text>
+
+                            <!-- Process 5.1 -->
+                            <rect x="650" y="150" width="140" height="60" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+                            <text x="720" y="175" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">5.1</text>
+                            <text x="720" y="192" text-anchor="middle" font-size="11" font-weight="600" fill="#047857">Verify Payment</text>
+
+                            <!-- Process 5.2 -->
+                            <rect x="650" y="280" width="140" height="60" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="2"/>
+                            <text x="720" y="305" text-anchor="middle" font-size="11" font-weight="700" fill="#1e293b">5.2</text>
+                            <text x="720" y="322" text-anchor="middle" font-size="11" font-weight="600" fill="#047857">Process Transaction</text>
+
+                            <!-- Data Stores -->
+                            <rect x="650" y="450" width="140" height="45" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+                            <text x="720" y="470" text-anchor="middle" font-size="10" font-weight="700" fill="#92400e">D1: User Profiles</text>
+
+                            <rect x="350" y="520" width="140" height="45" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+                            <text x="420" y="540" text-anchor="middle" font-size="10" font-weight="700" fill="#92400e">D2: Product Catalog</text>
+
+                            <rect x="50" y="520" width="140" height="45" rx="4" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
+                            <text x="120" y="540" text-anchor="middle" font-size="10" font-weight="700" fill="#92400e">D3: Order History</text>
+
+                            <!-- Flows between processes -->
+                            <line x1="190" y1="60" x2="350" y2="110" stroke="#6366f1" stroke-width="1.5" marker-end="url(#b1)"/>
+                            <line x1="190" y1="160" x2="350" y2="110" stroke="#6366f1" stroke-width="1.5" marker-end="url(#b1)"/>
+                            <line x1="190" y1="280" x2="350" y2="210" stroke="#6366f1" stroke-width="1.5" marker-end="url(#b1)"/>
+                            <line x1="190" y1="380" x2="350" y2="330" stroke="#6366f1" stroke-width="1.5" marker-end="url(#b1)"/>
+                            <line x1="490" y1="110" x2="650" y2="180" stroke="#8b5cf6" stroke-width="1.5" marker-end="url(#b2)"/>
+                            <line x1="490" y1="210" x2="650" y2="180" stroke="#8b5cf6" stroke-width="1.5" marker-end="url(#b2)"/>
+                            <line x1="490" y1="330" x2="650" y2="310" stroke="#ec4899" stroke-width="1.5" marker-end="url(#b3)"/>
+                            <line x1="490" y1="430" x2="650" y2="310" stroke="#ec4899" stroke-width="1.5" marker-end="url(#b3)"/>
+
+                            <!-- Data store flows -->
+                            <line x1="120" y1="520" x2="120" y2="410" stroke="#d97706" stroke-width="1.5" marker-end="url(#b4)"/>
+                            <line x1="420" y1="520" x2="420" y2="460" stroke="#d97706" stroke-width="1.5" marker-end="url(#b4)"/>
+                            <line x1="720" y1="450" x2="720" y2="340" stroke="#d97706" stroke-width="1.5" marker-end="url(#b4)"/>
+
+                            <defs>
+                                <marker id="b1" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+                                    <path d="M0,0 L0,8 L7,4 z" fill="#6366f1"/>
+                                </marker>
+                                <marker id="b2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+                                    <path d="M0,0 L0,8 L7,4 z" fill="#8b5cf6"/>
+                                </marker>
+                                <marker id="b3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+                                    <path d="M0,0 L0,8 L7,4 z" fill="#ec4899"/>
+                                </marker>
+                                <marker id="b4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+                                    <path d="M0,0 L0,8 L7,4 z" fill="#d97706"/>
+                                </marker>
+                            </defs>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <div class="glass-card full-width">
+                <h3 class="card-title">Interface Prototypes</h3>
+                <div class="prototype-tabs">
+                    <button class="proto-tab active" onclick="switchProto('home')">Homepage</button>
+                    <button class="proto-tab" onclick="switchProto('ai')">AI Styling</button>
+                    <button class="proto-tab" onclick="switchProto('tryon')">Virtual Try-On</button>
+                    <button class="proto-tab" onclick="switchProto('checkout')">Checkout</button>
+                </div>
+
+                <div id="proto-home" class="proto-content active">
+                    <div class="phone-mockup">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen">
+                            <div class="app-header">
+                                <span class="app-logo">SF</span>
+                                <span class="app-title">SmartFit</span>
+                                <span class="app-icon">🔍</span>
+                            </div>
+                            <div class="hero-banner">
+                                <div class="hero-text">
+                                    <h3>Summer 2025</h3>
+                                    <p>AI-curated collections</p>
+                                    <button>Explore</button>
+                                </div>
+                            </div>
+                            <div class="category-row">
+                                <div class="cat-item">Women</div>
+                                <div class="cat-item">Men</div>
+                                <div class="cat-item">Kids</div>
+                                <div class="cat-item">Sale</div>
+                            </div>
+                            <div class="product-grid">
+                                <div class="prod-card"></div>
+                                <div class="prod-card"></div>
+                                <div class="prod-card"></div>
+                                <div class="prod-card"></div>
+                            </div>
+                            <div class="ai-fab">✨ AI Style</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="proto-ai" class="proto-content">
+                    <div class="phone-mockup">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen">
+                            <div class="app-header dark">
+                                <span>←</span>
+                                <span>AI Stylist</span>
+                                <span>⚙️</span>
+                            </div>
+                            <div class="chat-bubble bot">
+                                Hi! What occasion are you shopping for?
+                            </div>
+                            <div class="chat-bubble user">
+                                I need a business casual outfit for a presentation
+                            </div>
+                            <div class="chat-bubble bot">
+                                Great! What is your budget range?
+                            </div>
+                            <div class="quick-chips">
+                                <span>Under $100</span>
+                                <span>$100-200</span>
+                                <span>$200+</span>
+                            </div>
+                            <div class="ai-results">
+                                <div class="outfit-card">
+                                    <div class="outfit-img"></div>
+                                    <p>Professional Blazer Set</p>
+                                    <span>$149</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="proto-tryon" class="proto-content">
+                    <div class="phone-mockup">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen">
+                            <div class="app-header dark">
+                                <span>←</span>
+                                <span>Virtual Try-On</span>
+                                <span>📷</span>
+                            </div>
+                            <div class="camera-view">
+                                <div class="body-outline"></div>
+                                <div class="cloth-overlay"></div>
+                                <div class="ar-controls">
+                                    <button>←</button>
+                                    <button>→</button>
+                                    <button>↻</button>
+                                    <button>+</button>
+                                    <button>-</button>
+                                </div>
+                            </div>
+                            <div class="tryon-actions">
+                                <button class="btn-secondary">Retake Photo</button>
+                                <button class="btn-primary">Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="proto-checkout" class="proto-content">
+                    <div class="phone-mockup">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen">
+                            <div class="app-header dark">
+                                <span>←</span>
+                                <span>Checkout</span>
+                                <span></span>
+                            </div>
+                            <div class="order-list">
+                                <div class="order-item">
+                                    <div class="item-thumb"></div>
+                                    <div class="item-info">
+                                        <p>Classic Blazer</p>
+                                        <span>$89.99</span>
+                                    </div>
+                                </div>
+                                <div class="order-item">
+                                    <div class="item-thumb"></div>
+                                    <div class="item-info">
+                                        <p>Slim Fit Chinos</p>
+                                        <span>$59.99</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="order-total">
+                                <span>Total</span>
+                                <span class="total-price">$149.98</span>
+                            </div>
+                            <button class="checkout-btn">Pay Securely</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Phase 5: Testing -->
+        <section id="phase5" class="phase-section">
+            <div class="section-header">
+                <span class="phase-number">05</span>
+                <div class="phase-title-group">
+                    <h2>Testing & Implementation</h2>
+                    <p>Quality assurance and deployment strategy</p>
+                </div>
+            </div>
+
+            <div class="grid-3">
+                <div class="tech-card">
+                    <div class="tech-icon" style="background: #e0e7ff; color: #4338ca;">⚛️</div>
+                    <h4>Frontend</h4>
+                    <p>React 18 + TypeScript</p>
+                    <span class="tech-tag">Next.js</span>
+                    <span class="tech-tag">Tailwind</span>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon" style="background: #dbeafe; color: #1d4ed8;">◈</div>
+                    <h4>Backend</h4>
+                    <p>Node.js Microservices</p>
+                    <span class="tech-tag">GraphQL</span>
+                    <span class="tech-tag">Redis</span>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon" style="background: #f3e8ff; color: #7c3aed;">🧠</div>
+                    <h4>AI/ML</h4>
+                    <p>TensorFlow + PyTorch</p>
+                    <span class="tech-tag">OpenCV</span>
+                    <span class="tech-tag">ONNX</span>
+                </div>
+            </div>
+
+            <div class="glass-card full-width">
+                <h3 class="card-title">Testing Matrix</h3>
+                <div class="test-grid">
+                    <div class="test-card">
+                        <div class="test-progress" style="--progress: 100%"></div>
+                        <h4>Unit Testing</h4>
+                        <p>Jest + React Testing Library</p>
+                        <span class="test-status passed">342 passed</span>
+                    </div>
+                    <div class="test-card">
+                        <div class="test-progress" style="--progress: 94%"></div>
+                        <h4>Integration</h4>
+                        <p>API contract validation</p>
+                        <span class="test-status passed">89 passed</span>
+                    </div>
+                    <div class="test-card">
+                        <div class="test-progress" style="--progress: 87%"></div>
+                        <h4>E2E Testing</h4>
+                        <p>Cypress + Selenium</p>
+                        <span class="test-status warning">56 passed, 8 pending</span>
+                    </div>
+                    <div class="test-card">
+                        <div class="test-progress" style="--progress: 100%"></div>
+                        <h4>Security Audit</h4>
+                        <p>OWASP + Penetration</p>
+                        <span class="test-status passed">0 critical</span>
+                    </div>
+                    <div class="test-card">
+                        <div class="test-progress" style="--progress: 92%"></div>
+                        <h4>Performance</h4>
+                        <p>Load testing @ 10k RPS</p>
+                        <span class="test-status passed">p95 &lt; 200ms</span>
+                    </div>
+                    <div class="test-card">
+                        <div class="test-progress" style="--progress: 78%"></div>
+                        <h4>Accessibility</h4>
+                        <p>WCAG 2.1 AA compliance</p>
+                        <span class="test-status warning">12 issues</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Phase 6: Monitoring -->
+        <section id="phase6" class="phase-section">
+            <div class="section-header">
+                <span class="phase-number">06</span>
+                <div class="phase-title-group">
+                    <h2>Monitoring & Control</h2>
+                    <p>Ongoing optimization and risk management</p>
+                </div>
+            </div>
+
+            <div class="grid-2">
+                <div class="glass-card">
+                    <h3 class="card-title">KPI Dashboard</h3>
+                    <div class="kpi-list">
+                        <div class="kpi-item">
+                            <div class="kpi-bar" style="--value: 87%">
+                                <div class="kpi-fill"></div>
+                            </div>
+                            <div class="kpi-info">
+                                <span>User Satisfaction</span>
+                                <span class="kpi-value">4.4/5.0</span>
+                            </div>
+                        </div>
+                        <div class="kpi-item">
+                            <div class="kpi-bar" style="--value: 92%">
+                                <div class="kpi-fill"></div>
+                            </div>
+                            <div class="kpi-info">
+                                <span>AI Accuracy</span>
+                                <span class="kpi-value">91.8%</span>
+                            </div>
+                        </div>
+                        <div class="kpi-item">
+                            <div class="kpi-bar" style="--value: 63%">
+                                <div class="kpi-fill"></div>
+                            </div>
+                            <div class="kpi-info">
+                                <span>Return Rate Reduction</span>
+                                <span class="kpi-value">-37%</span>
+                            </div>
+                        </div>
+                        <div class="kpi-item">
+                            <div class="kpi-bar" style="--value: 78%">
+                                <div class="kpi-fill"></div>
+                            </div>
+                            <div class="kpi-info">
+                                <span>Conversion Rate</span>
+                                <span class="kpi-value">8.2%</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glass-card">
+                    <h3 class="card-title">Risk Register</h3>
+                    <div class="risk-list">
+                        <div class="risk-item high">
+                            <span class="risk-badge">HIGH</span>
+                            <p>AI model drift affecting recommendation quality</p>
+                            <span class="risk-mit">Weekly retraining pipeline</span>
+                        </div>
+                        <div class="risk-item medium">
+                            <span class="risk-badge">MED</span>
+                            <p>Third-party payment gateway downtime</p>
+                            <span class="risk-mit">Fallback to Stripe + PayPal</span>
+                        </div>
+                        <div class="risk-item low">
+                            <span class="risk-badge">LOW</span>
+                            <p>Seasonal inventory surge</p>
+                            <span class="risk-mit">Auto-scaling cloud infra</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="conclusion-card">
+                <h3>Project Conclusion</h3>
+                <p>SmartFit successfully bridges the gap between physical and digital fashion retail through innovative AI technologies. The platform delivers measurable improvements in customer confidence, reduces return rates by 37%, and creates a scalable foundation for future growth in the $9.23B AI fashion market.</p>
+                <div class="team-signature">
+                    <span>Team: Seif, Hamza K., Hamza D., Mohammed, Ahmed</span>
+                    <span>Leader: Hamza</span>
+                    <span>May - June 2025</span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <p>SmartFit System Analysis & Design Project</p>
+        <p>Built with modern web technologies for academic demonstration</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
